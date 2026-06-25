@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Portfolio — Editkaro.in | Short Form, Long Form, Gaming, Football, Anime &amp; More</title>
+<meta name="description" content="Browse Editkaro.in's video editing portfolio: short-form, long-form, gaming, football, documentary, color grading, anime, eCommerce and ad edits." />
+<meta name="keywords" content="video editing portfolio, short form video, long form video, gaming edits, football edits, anime edits, color grading, ecommerce ads, Editkaro" />
+<link rel="canonical" href="https://editkaro.in/portfolio.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="loader" class="loader">
+  <div class="loader-mark">EK</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<div id="cursor-dot" class="cursor-dot"></div>
+<div id="cursor-ring" class="cursor-ring"></div>
+
+<header id="navbar" class="navbar">
+  <a href="index.html" class="nav-logo">EDITKARO<span class="dot">.</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html" class="active">Portfolio</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a href="contact.html" class="nav-cta">Start a project</a>
+  <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <section class="page-header">
+    <div class="section-head reveal-up">
+      <span class="eyebrow">Selected work</span>
+      <h1 class="stack-heading"><span>OUR</span><span>WORK</span></h1>
+      <p class="page-header-sub">Twelve projects across nine categories — filter below to see exactly the kind of edit you're after.</p>
+    </div>
+  </section>
+
+  <section id="reel" class="reel-section">
+    <div class="reel-pin">
+      <div class="section-head section-head--dark reveal-up">
+        <span class="eyebrow eyebrow--lime">The reel</span>
+        <h2 class="stack-heading stack-heading--dark"><span>FRAME BY</span><span>FRAME</span></h2>
+      </div>
+
+      <div class="reel-track-wrap">
+        <div class="reel-track" id="reelTrack">
+
+          <figure class="reel-card">
+            <video class="bg-video" muted loop playsinline autoplay>
+              <source src="assets/video/reel-shortform.mp4" type="video/mp4">
+            </video>
+            <figcaption><span class="reel-cat">Short Form</span><span class="reel-title">Scroll-Stopper, 2026</span></figcaption>
+          </figure>
+
+          <figure class="reel-card">
+            <video class="bg-video" muted loop playsinline autoplay>
+              <source src="assets/video/reel-gaming.mp4" type="video/mp4">
+            </video>
+            <figcaption><span class="reel-cat">Gaming</span><span class="reel-title">Clutch Montage, 2026</span></figcaption>
+          </figure>
+
+          <figure class="reel-card reel-card--lg">
+            <video class="bg-video" muted loop playsinline autoplay>
+              <source src="assets/video/reel-documentary.mp4" type="video/mp4">
+            </video>
+            <figcaption><span class="reel-cat">Documentary</span><span class="reel-title">Drive to Survive, Ep. 01</span></figcaption>
+          </figure>
+
+          <figure class="reel-card">
+            <video class="bg-video" muted loop playsinline autoplay>
+              <source src="assets/video/reel-football.mp4" type="video/mp4">
+            </video>
+            <figcaption><span class="reel-cat">Football</span><span class="reel-title">Matchday Hype</span></figcaption>
+          </figure>
+
+          <figure class="reel-card">
+            <video class="bg-video" muted loop playsinline autoplay>
+              <source src="assets/video/reel-ecommerce.mp4" type="video/mp4">
+            </video>
+            <figcaption><span class="reel-cat">eCommerce</span><span class="reel-title">Launch Film — Aura</span></figcaption>
+          </figure>
+
+          <figure class="reel-card reel-card--lg">
+            <img class="bg-video" src="assets/img/anime-samurai.jpg" alt="Anime-style edit still" loading="lazy" />
+            <figcaption><span class="reel-cat">Anime</span><span class="reel-title">AMV — Tempo</span></figcaption>
+          </figure>
+
+          <figure class="reel-card">
+            <img class="bg-video" src="assets/img/f1-lineup.jpg" alt="Motorsport color grade still" loading="lazy" />
+            <figcaption><span class="reel-cat">Color Grade</span><span class="reel-title">Golden Hour Pass</span></figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="portfolio">
+    <div class="section-head reveal-up">
+      <span class="eyebrow">All projects</span>
+      <h2 class="stack-heading"><span>FILTER BY</span><span>CATEGORY</span></h2>
+    </div>
+
+    <div class="filter-row reveal-up" id="filterRow">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="short">Short Form</button>
+      <button class="filter-btn" data-filter="long">Long Form</button>
+      <button class="filter-btn" data-filter="gaming">Gaming</button>
+      <button class="filter-btn" data-filter="football">Football</button>
+      <button class="filter-btn" data-filter="documentary">Documentary</button>
+      <button class="filter-btn" data-filter="anime">Anime</button>
+      <button class="filter-btn" data-filter="ecommerce">eCommerce</button>
+      <button class="filter-btn" data-filter="grade">Color Grading</button>
+      <button class="filter-btn" data-filter="ads">Ads</button>
+    </div>
+
+    <div class="portfolio-grid" id="portfolioGrid">
+
+      <article class="portfolio-item reveal-up" data-category="short" data-title="Scroll-Stopper" data-tag="Short Form" data-desc="A fast-cut Reel built for retention — hook in the first second, payoff before the swipe.">
+        <div class="portfolio-thumb"><video class="bg-video" muted loop playsinline autoplay><source src="assets/video/reel-shortform.mp4" type="video/mp4"></video></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Short Form</span><h3>Scroll-Stopper</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="long" data-title="The Long Game" data-tag="Long Form" data-desc="A 20-minute YouTube narrative paced for watch-time and story arcs.">
+        <div class="portfolio-thumb"><video class="bg-video" muted loop playsinline autoplay><source src="assets/video/portfolio-longform.mp4" type="video/mp4"></video></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Long Form</span><h3>The Long Game</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="gaming" data-title="Clutch Montage" data-tag="Gaming" data-desc="Stream highlight reel synced frame-tight to in-game moments.">
+        <div class="portfolio-thumb"><video class="bg-video" muted loop playsinline autoplay><source src="assets/video/reel-gaming.mp4" type="video/mp4"></video></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Gaming</span><h3>Clutch Montage</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="football" data-title="Matchday Hype" data-tag="Football" data-desc="A pre-match hype edit built to spike fan engagement.">
+        <div class="portfolio-thumb"><img class="bg-video" src="assets/img/messi-celebrate.jpg" alt="Football campaign still" loading="lazy" /></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Football</span><h3>Matchday Hype</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="documentary" data-title="Drive to Survive, Ep. 01" data-tag="Documentary" data-desc="Episode one of a motorsport documentary series — slow pacing, deep color.">
+        <div class="portfolio-thumb"><video class="bg-video" muted loop playsinline autoplay><source src="assets/video/reel-documentary.mp4" type="video/mp4"></video></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Documentary</span><h3>Drive to Survive, Ep. 01</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="grade" data-title="Golden Hour Pass" data-tag="Color Grading" data-desc="A warm cinematic grade applied across a 12-piece motorsport campaign.">
+        <div class="portfolio-thumb"><img class="bg-video" src="assets/img/f1-lineup.jpg" alt="Color grading campaign still" loading="lazy" /></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Color Grading</span><h3>Golden Hour Pass</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="anime" data-title="AMV — Tempo" data-tag="Anime" data-desc="Beat-synced anime montage edit with custom motion transitions.">
+        <div class="portfolio-thumb"><img class="bg-video" src="assets/img/anime-samurai.jpg" alt="Anime edit still" loading="lazy" /></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Anime</span><h3>AMV — Tempo</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="ecommerce" data-title="Launch Film — Aura" data-tag="eCommerce" data-desc="A performance-first product launch ad built for paid social.">
+        <div class="portfolio-thumb"><video class="bg-video" muted loop playsinline autoplay><source src="assets/video/reel-ecommerce.mp4" type="video/mp4"></video></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">eCommerce</span><h3>Launch Film — Aura</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="ads" data-title="Creative Spot — Nova" data-tag="Ads" data-desc="A concept-led brand spot for a product launch.">
+        <div class="portfolio-thumb"><video class="bg-video" muted loop playsinline autoplay><source src="assets/video/portfolio-ads.mp4" type="video/mp4"></video></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Ads</span><h3>Creative Spot — Nova</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="short" data-title="Office Culture Cut" data-tag="Short Form" data-desc="A behind-the-scenes, meme-style short built for internal brand culture content.">
+        <div class="portfolio-thumb"><img class="bg-video" src="assets/img/office-meme.jpg" alt="Brand culture short-form still" loading="lazy" /></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Short Form</span><h3>Office Culture Cut</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="long" data-title="The Interview" data-tag="Long Form" data-desc="A multi-cam travel documentary edit with dynamic angle switching.">
+        <div class="portfolio-thumb"><img class="bg-video" src="assets/img/eiffel.jpg" alt="Travel documentary still" loading="lazy" /></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Long Form</span><h3>The Interview</h3></div>
+      </article>
+
+      <article class="portfolio-item reveal-up" data-category="gaming" data-title="Season Recap" data-tag="Gaming" data-desc="A full-season highlight recap with anime-inspired motion graphics.">
+        <div class="portfolio-thumb"><img class="bg-video" src="assets/img/sza.jpg" alt="Music campaign still" loading="lazy" /></div>
+        <div class="portfolio-meta"><span class="portfolio-cat">Gaming</span><h3>Season Recap</h3></div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer id="footer" class="footer">
+  <div class="footer-top">
+    <span class="footer-logo">EDITKARO<span class="dot">.</span>IN</span>
+    <a href="contact.html" class="footer-cta">Start a project →</a>
+  </div>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <span class="footer-heading">Quick Links</span>
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <span class="footer-heading">Social</span>
+      <a href="#" class="social-link">Instagram</a>
+      <a href="#" class="social-link">YouTube</a>
+      <a href="#" class="social-link">LinkedIn</a>
+      <a href="#" class="social-link">Twitter / X</a>
+    </div>
+    <div class="footer-col">
+      <span class="footer-heading">Studio</span>
+      <span class="footer-text">Mumbai, India</span>
+      <a href="mailto:hello@editkaro.in">hello@editkaro.in</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Editkaro.in. All rights reserved.</span>
+    <span>Crafting stories that stop the scroll.</span>
+  </div>
+</footer>
+
+<div id="videoModal" class="video-modal">
+  <div class="video-modal-inner">
+    <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+    <div class="modal-video-area">
+      <video class="modal-video" id="modalVideo" controls playsinline poster="">
+        <source src="" type="video/mp4" id="modalVideoSource">
+      </video>
+      <span class="modal-video-label" id="modalVideoLabel">Drop project clip here</span>
+    </div>
+    <div class="modal-info">
+      <span class="modal-tag" id="modalTag"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+PROJECT REPORT - EDITKARO.IN WEBSITE
+======================================
+
+CHANGES MADE
+------------
+
+1. Split the website into four separate pages (Home, Portfolio, About Us,
+   Contact Us) instead of one long scrolling page, with a shared navbar
+   and footer across all of them.
+
+2. Home page: hero section with background video, services overview,
+   stats with animated counters, client testimonials, and an email
+   collector form to capture subscriber emails.
+
+3. Portfolio page: a horizontally scrolling "reel" section plus a
+   filterable grid of 12 projects covering all required categories
+   (Short Form, Long Form, Gaming, Football, Documentary, Color Grading,
+   Anime, eCommerce, Ads). Clicking a project opens a video preview
+   modal.
+
+4. About Us page: mission and vision statements, a "why choose us"
+   section, and a placeholder team grid (since no real team data was
+   available).
+
+5. Contact Us page: a form collecting name, email, phone, and message,
+   with full validation before submission.
+
+6. Connected both the email collector and the contact form to Google
+   Sheets using Google Apps Script, so every submission is automatically
+   saved as a new row (with timestamp, the submitted details, and which
+   page it came from).
+
+7. Made sure every nav link, footer link, and button on the site goes
+   somewhere real - no dead or placeholder links.
+
+8. Added basic SEO: unique page titles and descriptions, one main
+   heading per page, a robots.txt, and a sitemap.xml.
+
+9. Made the site responsive across mobile, tablet, and desktop screen
+   sizes.
+
+
+CHALLENGES FACED AND HOW THEY WERE OVERCOME
+--------------------------------------------
+
+1. Custom cursor disappearing randomly.
+   The first version of the custom cursor relied on a "mouse leave"
+   event that fired unreliably during fast mouse movement, causing the
+   cursor to vanish. This was fixed by rewriting the visibility logic
+   so the cursor only hides when the browser window itself loses focus
+   or the mouse truly leaves the page, not on every small movement.
+
+2. Switching from a one-page site to four separate pages.
+   The original site used in-page links (like #contact) to jump between
+   sections. Splitting into separate HTML files meant rebuilding how the
+   navigation bar knows which page is currently active, since that
+   logic used to be based on scroll position within a single page.
+   This was solved by setting the active page directly in each page's
+   HTML, with a backup script that detects it automatically from the
+   page's filename if needed.
+
+3. Saving form submissions without a backend server.
+   The assignment required form data to be stored in a Google Sheet,
+   but the project has no server of its own to handle that. This was
+   solved using Google Apps Script, which lets a Google Sheet act as a
+   simple receiver for form data through a free, deployable web link
+   (no separate hosting or backend code needed).
+
+4. No real content for the About Us team section.
+   Since there were no real names, roles, or photos for the team,
+   placeholder names and roles were added along with available stock
+   images, clearly meant to be swapped out later with real team
+   information.
+
+5. Large video file sizes slowing down the page.
+   The original video clips were very large (some in the hundreds of
+   MB). These were compressed and trimmed down significantly using
+   video editing tools, cutting total file size from hundreds of MB
+   down to around 7MB across all videos and images combined, without a
+   noticeable drop in visual quality.

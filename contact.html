@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Contact Us — Editkaro.in | Start Your Project</title>
+<meta name="description" content="Get in touch with Editkaro.in for video editing and social media marketing. Tell us about your project and we'll reply within one business day." />
+<meta name="keywords" content="contact Editkaro, hire video editor, video editing agency contact, social media marketing agency contact" />
+<link rel="canonical" href="https://editkaro.in/contact.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="loader" class="loader">
+  <div class="loader-mark">EK</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<div id="cursor-dot" class="cursor-dot"></div>
+<div id="cursor-ring" class="cursor-ring"></div>
+
+<header id="navbar" class="navbar">
+  <a href="index.html" class="nav-logo">EDITKARO<span class="dot">.</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+  <a href="contact.html" class="nav-cta">Start a project</a>
+  <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <section class="page-header">
+    <div class="section-head reveal-up">
+      <span class="eyebrow">Let's talk</span>
+      <h1 class="stack-heading"><span>START A</span><span>PROJECT</span></h1>
+      <p class="page-header-sub">Tell us about the project and we'll reply within one business day.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="contact-grid">
+      <div class="contact-side reveal-up">
+        <p class="contact-lead">
+          Prefer email? Reach us directly at
+          <a href="mailto:hello@editkaro.in" class="contact-email">hello@editkaro.in</a>.
+        </p>
+        <div class="contact-detail">
+          <span class="why-num">Studio</span>
+          <p>Mumbai, India</p>
+        </div>
+        <div class="contact-detail">
+          <span class="why-num">Hours</span>
+          <p>Mon – Sat, 10am – 7pm IST</p>
+        </div>
+        <div class="contact-detail">
+          <span class="why-num">Response</span>
+          <p>Within one business day</p>
+        </div>
+      </div>
+
+      <form id="contactForm" class="contact-form reveal-up" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" />
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" />
+            <span class="form-error" id="phoneError"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email" />
+          <span class="form-error" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your project"></textarea>
+          <span class="form-error" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+          <span class="btn-text">Send Message</span>
+        </button>
+        <p class="form-error" id="formError"></p>
+        <p class="form-success" id="formSuccess">Thanks — we'll be in touch within one business day.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer id="footer" class="footer">
+  <div class="footer-top">
+    <span class="footer-logo">EDITKARO<span class="dot">.</span>IN</span>
+    <a href="contact.html" class="footer-cta">Start a project →</a>
+  </div>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <span class="footer-heading">Quick Links</span>
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <span class="footer-heading">Social</span>
+      <a href="#" class="social-link">Instagram</a>
+      <a href="#" class="social-link">YouTube</a>
+      <a href="#" class="social-link">LinkedIn</a>
+      <a href="#" class="social-link">Twitter / X</a>
+    </div>
+    <div class="footer-col">
+      <span class="footer-heading">Studio</span>
+      <span class="footer-text">Mumbai, India</span>
+      <a href="mailto:hello@editkaro.in">hello@editkaro.in</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Editkaro.in. All rights reserved.</span>
+    <span>Crafting stories that stop the scroll.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
